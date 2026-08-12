@@ -1,8 +1,8 @@
  Title: Structural stability of a (polynomial-reducible) nonlinear dynamical system using Algebraic Capacity 
  
- Author:Amit Kumar
+ Author: Amit Kumar
  
- Date:August 2026
+ Date: August 2026
  
  Publication: arXiv:2604.12930v2 
  
